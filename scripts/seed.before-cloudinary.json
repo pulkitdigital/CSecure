@@ -1,0 +1,1235 @@
+{
+  "categories": [
+    {
+      "name": "Room Heaters",
+      "slug": "room-heaters",
+      "description": "Quartz, halogen, sun and fan heaters for bedrooms, study areas and offices.",
+      "coverImage": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/3-840x840.webp",
+      "order": 1,
+      "showOnHome": true
+    },
+    {
+      "name": "Induction Cooktops",
+      "slug": "induction-cooktops",
+      "description": "Touch-control induction with preset Indian cooking modes.",
+      "coverImage": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/9-840x840.webp",
+      "order": 2,
+      "showOnHome": true
+    },
+    {
+      "name": "Infrared Cooktops",
+      "slug": "infrared-cooktops",
+      "description": "Stainless steel infrared cooktops with touch presets and a rotary heat knob. Work with any flat-bottom vessel.",
+      "coverImage": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/10-840x840.webp",
+      "order": 3,
+      "showOnHome": true
+    },
+    {
+      "name": "Electric Kettles",
+      "slug": "electric-kettles",
+      "description": "Everyday water heating in red, green and yellow.",
+      "coverImage": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/6-840x840.webp",
+      "order": 4,
+      "showOnHome": true
+    },
+    {
+      "name": "Irons",
+      "slug": "irons",
+      "description": "Dry, heavyweight and steam irons for daily garment care.",
+      "coverImage": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/13-840x840.webp",
+      "order": 5,
+      "showOnHome": true
+    }
+  ],
+  "products": [
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "1 Year",
+      "colours": [],
+      "galleryUrls": [],
+      "featured": true,
+      "published": true,
+      "sku": "CSECURE-001",
+      "title": "Quartz Room Heater 400W/800W",
+      "category": "room-heaters",
+      "imageUrl": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/1-840x840.webp",
+      "features": [
+        "400W / 800W",
+        "2 quartz tubes",
+        "Tip-over switch"
+      ],
+      "shortDescription": "Two quartz tubes, two heat settings and a tip-over switch. Quick, quiet warmth for small rooms and desks.",
+      "fullDescription": "The CSecure Quartz Room Heater gives quick, targeted radiant warmth for small rooms, bedrooms, study areas and office desks. Turn the knob to 400W for a mild chill or 800W on the coldest days.",
+      "specs": [
+        {
+          "key": "Heater type",
+          "value": "Quartz room heater"
+        },
+        {
+          "key": "Heating tubes",
+          "value": "2 quartz tubes"
+        },
+        {
+          "key": "Power settings",
+          "value": "Low 400W, High 800W"
+        },
+        {
+          "key": "Control",
+          "value": "Rotary knob"
+        },
+        {
+          "key": "Heating",
+          "value": "Instant radiant, fan-free"
+        },
+        {
+          "key": "Safety",
+          "value": "Automatic tip-over safety switch, front metal mesh grill and cool-touch body"
+        },
+        {
+          "key": "Power supply",
+          "value": "220–240V AC, 50Hz"
+        },
+        {
+          "key": "Ideal for",
+          "value": "Small rooms, bedrooms, study areas, office desks"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Warm in seconds",
+          "text": "Two quartz tubes heat up quickly and send warmth straight to where you sit."
+        },
+        {
+          "title": "Two heat settings",
+          "text": "400W for a mild chill, 800W for peak winter, so you only use the power you need."
+        },
+        {
+          "title": "Tip-over safety",
+          "text": "Power cuts off automatically if the heater tilts or falls, a safer choice for homes with children and pets."
+        },
+        {
+          "title": "Silent operation",
+          "text": "No fan, so no noise while you sleep, work or study."
+        },
+        {
+          "title": "Easy to move",
+          "text": "Compact and light enough to carry from room to room and store after winter."
+        }
+      ],
+      "order": 1
+    },
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "1 Year",
+      "colours": [],
+      "galleryUrls": [],
+      "featured": false,
+      "published": true,
+      "sku": "CSECURE-002",
+      "title": "Halogen Room Heater 400W/800W, 2 Tube",
+      "category": "room-heaters",
+      "imageUrl": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/2-840x840.webp",
+      "features": [
+        "400W / 800W",
+        "2 halogen tubes",
+        "Tip-over switch"
+      ],
+      "shortDescription": "A compact two-tube halogen heater with two heat settings, fan-free warmth and a tip-over switch.",
+      "fullDescription": "A compact radiant heater for small rooms, bedrooms, study areas and office desks. Two halogen tubes deliver instant warmth with no fan noise, and the tip-over switch cuts power if the heater is knocked over.",
+      "specs": [
+        {
+          "key": "Heater type",
+          "value": "Halogen room heater"
+        },
+        {
+          "key": "Heating tubes",
+          "value": "2 halogen tubes"
+        },
+        {
+          "key": "Power settings",
+          "value": "Low 400W, High 800W"
+        },
+        {
+          "key": "Control",
+          "value": "Rotary knob"
+        },
+        {
+          "key": "Heating",
+          "value": "Instant radiant, fan-free"
+        },
+        {
+          "key": "Safety",
+          "value": "Automatic tip-over safety switch, front metal mesh grill and cool-touch body"
+        },
+        {
+          "key": "Power supply",
+          "value": "220–240V AC, 50Hz"
+        },
+        {
+          "key": "Ideal for",
+          "value": "Small rooms, bedrooms, study areas, office desks"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Instant, targeted warmth",
+          "text": "Two heating tubes warm up within seconds."
+        },
+        {
+          "title": "Two heat settings",
+          "text": "Switch between 400W and 800W to match the room and keep electricity use in check."
+        },
+        {
+          "title": "Tip-over safety",
+          "text": "Automatic cut-off if the heater tilts or falls."
+        },
+        {
+          "title": "Quiet by design",
+          "text": "Fan-free heating, with nothing to disturb sleep or study."
+        },
+        {
+          "title": "Compact and portable",
+          "text": "Light, space-saving build that is easy to carry and store."
+        }
+      ],
+      "order": 2
+    },
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "1 Year",
+      "colours": [],
+      "galleryUrls": [],
+      "featured": true,
+      "published": true,
+      "sku": "CSECURE-003",
+      "title": "3 Tube Halogen Room Heater 1200W",
+      "category": "room-heaters",
+      "imageUrl": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/3-840x840.webp",
+      "features": [
+        "400 / 800 / 1200W",
+        "3 halogen tubes",
+        "Tip-over switch"
+      ],
+      "shortDescription": "Three halogen tubes and three heat levels up to 1200W, with fan-free heating and tip-over protection.",
+      "fullDescription": "Three halogen tubes give quick radiant warmth across a wider area. Choose 400W, 800W or 1200W to suit the room, with silent, fan-free heating that doesn't blow dust around.",
+      "specs": [
+        {
+          "key": "Heater type",
+          "value": "Halogen room heater"
+        },
+        {
+          "key": "Heating tubes",
+          "value": "3 halogen tubes"
+        },
+        {
+          "key": "Power settings",
+          "value": "Low 400W, Medium 800W, High 1200W"
+        },
+        {
+          "key": "Control",
+          "value": "Rotary knob"
+        },
+        {
+          "key": "Heating",
+          "value": "Instant radiant halogen, fan-free"
+        },
+        {
+          "key": "Safety",
+          "value": "Automatic tip-over safety switch, front metal mesh grill and cool-touch shockproof body"
+        },
+        {
+          "key": "Power supply",
+          "value": "220–240V AC, 50Hz"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Fast, wide warmth",
+          "text": "Three halogen tubes heat up within seconds."
+        },
+        {
+          "title": "Three heat levels",
+          "text": "Move between lower and higher settings to match the room and control electricity use."
+        },
+        {
+          "title": "Tip-over safety",
+          "text": "Power cuts off if the heater tips over, adding safety for children and pets."
+        },
+        {
+          "title": "Silent and clean",
+          "text": "No fan, so no noise and no dust circulation."
+        },
+        {
+          "title": "Easy to move",
+          "text": "Lightweight build that moves easily between rooms."
+        }
+      ],
+      "order": 3
+    },
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "1 Year",
+      "colours": [],
+      "galleryUrls": [],
+      "featured": false,
+      "published": true,
+      "sku": "CSECURE-004",
+      "title": "Sun Room Heater with Oscillation",
+      "category": "room-heaters",
+      "imageUrl": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/4-840x840.webp",
+      "features": [
+        "Parabolic reflector",
+        "Motorised swing",
+        "Tip-over switch"
+      ],
+      "shortDescription": "A parabolic sun heater with motorised left-to-right swing to spread warmth across the room.",
+      "fullDescription": "The dish-shaped reflector concentrates radiant heat forward like sunlight, while the motorised swing moves it from side to side so warmth reaches more of the room, not just one spot.",
+      "specs": [
+        {
+          "key": "Heater type",
+          "value": "Sun heater with parabolic reflector"
+        },
+        {
+          "key": "Oscillation",
+          "value": "Motorised wide-angle, left to right"
+        },
+        {
+          "key": "Control",
+          "value": "Rotary knob on base"
+        },
+        {
+          "key": "Heating",
+          "value": "Focused radiant heating, fan-free"
+        },
+        {
+          "key": "Safety",
+          "value": "Front metal grill, cool-touch shockproof housing and tip-over switch"
+        },
+        {
+          "key": "Power supply",
+          "value": "220–240V AC, 50Hz"
+        },
+        {
+          "key": "Ideal for",
+          "value": "Bedrooms, living rooms, offices"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Wide-angle swing",
+          "text": "Rotates smoothly from side to side to spread warmth evenly."
+        },
+        {
+          "title": "Focused, sun-like heat",
+          "text": "The reflector concentrates heat forward and warms you up within seconds."
+        },
+        {
+          "title": "Quiet and clean",
+          "text": "No fan, no motor noise and no dry dust circulation."
+        },
+        {
+          "title": "Safety grill, cool-touch body",
+          "text": "A sturdy front guard prevents accidental contact; the housing stays safe to handle."
+        },
+        {
+          "title": "Stable round base",
+          "text": "The wide base keeps it steady on floors and tables."
+        }
+      ],
+      "order": 4
+    },
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "1 Year",
+      "colours": [],
+      "galleryUrls": [],
+      "featured": false,
+      "published": true,
+      "sku": "CSECURE-005",
+      "title": "Portable Fan Room Heater 1000W/2000W",
+      "category": "room-heaters",
+      "imageUrl": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/5-840x840.webp",
+      "features": [
+        "1000W / 2000W",
+        "Fan-only mode",
+        "Thermostat"
+      ],
+      "shortDescription": "A blower heater with two heat levels, fan-only mode, adjustable thermostat and overheat cut-out.",
+      "fullDescription": "A high-speed blower pushes warm air across small and medium rooms within minutes. Set the mode and temperature with two knobs, stand it upright or lay it flat, and use the fan-only mode for air circulation in warmer months.",
+      "specs": [
+        {
+          "key": "Heater type",
+          "value": "Portable fan heater (blower)"
+        },
+        {
+          "key": "Power settings",
+          "value": "Low 1000W, High 2000W, plus fan only"
+        },
+        {
+          "key": "Controls",
+          "value": "Dual rotary knobs: mode and thermostat"
+        },
+        {
+          "key": "Placement",
+          "value": "Horizontal or vertical"
+        },
+        {
+          "key": "Safety",
+          "value": "Automatic overheat cut-out and cool-touch shockproof body"
+        },
+        {
+          "key": "Power supply",
+          "value": "220–240V AC, 50Hz"
+        },
+        {
+          "key": "Ideal for",
+          "value": "Small to medium rooms, bedrooms, offices"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Room-wide warmth",
+          "text": "The blower circulates warm air through the whole room."
+        },
+        {
+          "title": "Set your temperature",
+          "text": "The built-in thermostat holds the room at the level you choose."
+        },
+        {
+          "title": "All-season use",
+          "text": "Fan-only mode for air circulation when it isn't cold."
+        },
+        {
+          "title": "Fits tight spaces",
+          "text": "Sits flat on the floor or stands upright on a table."
+        },
+        {
+          "title": "Overheat protection",
+          "text": "A thermal cut-out switches the heater off if it gets too hot."
+        }
+      ],
+      "order": 5
+    },
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "",
+      "colours": [
+        {
+          "name": "Red",
+          "hex": "#c62a2a"
+        },
+        {
+          "name": "Green",
+          "hex": "#1f6b3a"
+        },
+        {
+          "name": "Yellow",
+          "hex": "#f2c230"
+        }
+      ],
+      "galleryUrls": [],
+      "featured": true,
+      "published": true,
+      "sku": "CSECURE-006",
+      "title": "Electric Kettle",
+      "category": "electric-kettles",
+      "imageUrl": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/6-840x840.webp",
+      "features": [
+        "Water-level window",
+        "Side handle",
+        "3 colours"
+      ],
+      "shortDescription": "A compact electric kettle with a front water-level window, in red, green and yellow.",
+      "fullDescription": "Made for everyday water heating at home, in the office or on a countertop. The front window shows the water level without opening the lid, and the wide side handle gives a steady grip when pouring.",
+      "specs": [
+        {
+          "key": "Product type",
+          "value": "Electric kettle"
+        },
+        {
+          "key": "Colours",
+          "value": "Red, Green, Yellow"
+        },
+        {
+          "key": "Features",
+          "value": "Front water-level window, side handle, top lid"
+        },
+        {
+          "key": "Power supply",
+          "value": "220–240V AC, 50Hz"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "See the water level",
+          "text": "The clear front window shows how much water is inside."
+        },
+        {
+          "title": "Three colours",
+          "text": "Red, green or yellow to suit your kitchen or desk."
+        },
+        {
+          "title": "Steady pour",
+          "text": "The wide side handle gives a firm hold."
+        },
+        {
+          "title": "Compact",
+          "text": "Fits easily on countertops and office desks."
+        }
+      ],
+      "order": 6
+    },
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "1 Year",
+      "colours": [],
+      "galleryUrls": [],
+      "featured": false,
+      "published": true,
+      "sku": "CSECURE-007",
+      "title": "Digital Induction Cooktop",
+      "category": "induction-cooktops",
+      "imageUrl": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/7-840x840.webp",
+      "features": [
+        "Any flat-bottom vessel",
+        "7 presets",
+        "Timer"
+      ],
+      "shortDescription": "Ceramic glass induction cooktop with LED display, Indian cooking presets and a timer. Works with any flat-bottom cookware.",
+      "fullDescription": "Works with the pots you already own: steel, aluminium, iron, copper, ceramic and glass. Dedicated buttons cover everyday Indian cooking, from dosa and chapati to boiling milk.",
+      "specs": [
+        {
+          "key": "Product type",
+          "value": "Induction cooktop"
+        },
+        {
+          "key": "Top plate",
+          "value": "Black ceramic glass"
+        },
+        {
+          "key": "Controls",
+          "value": "Push buttons with LED digital display"
+        },
+        {
+          "key": "Presets",
+          "value": "Soup, Rice, Boil Water, Hot Milk, Dosa/Chapati, All Cooking, Frying"
+        },
+        {
+          "key": "Other controls",
+          "value": "Voltage indicator, timer, power up/down, on/off"
+        },
+        {
+          "key": "Cookware",
+          "value": "Flat-bottom steel, aluminium, iron, copper, ceramic, glass"
+        },
+        {
+          "key": "Power supply",
+          "value": "220–240V AC, 50Hz"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Use the vessels you have",
+          "text": "Use the pots and pans already in your kitchen."
+        },
+        {
+          "title": "Indian preset menus",
+          "text": "One-touch Dosa/Chapati, Hot Milk, Boil Water, Rice, Soup and Frying."
+        },
+        {
+          "title": "Display and timer",
+          "text": "Adjust heat with the arrow keys and set a timer for hands-free cooking."
+        },
+        {
+          "title": "Voltage check",
+          "text": "A dedicated button shows the supply voltage; the glass carries a hot-surface warning."
+        },
+        {
+          "title": "Wipe-clean glass",
+          "text": "The smooth top wipes clean with a damp cloth once cool."
+        }
+      ],
+      "order": 7
+    },
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "1 Year",
+      "colours": [],
+      "galleryUrls": [],
+      "featured": false,
+      "published": true,
+      "sku": "CSECURE-014",
+      "title": "Push-Button Induction Cooktop",
+      "category": "induction-cooktops",
+      "imageUrl": "/products/cooktop-push-button-2.webp",
+      "features": [
+        "7 Indian presets",
+        "Timer",
+        "Voltage check"
+      ],
+      "shortDescription": "Push-button induction cooktop with Indian cooking presets, LED display, timer and voltage check.",
+      "fullDescription": "Works with the pots you already own: steel, aluminium, iron, copper, ceramic and glass. Dedicated buttons cover everyday Indian cooking, from dosa and chapati to boiling milk.",
+      "specs": [
+        {
+          "key": "Product type",
+          "value": "Induction cooktop"
+        },
+        {
+          "key": "Top plate",
+          "value": "Black ceramic glass"
+        },
+        {
+          "key": "Controls",
+          "value": "Push buttons with LED digital display"
+        },
+        {
+          "key": "Presets",
+          "value": "Soup, Rice, Boil Water, Hot Milk, Dosa/Chapati, All Cooking, Frying"
+        },
+        {
+          "key": "Other controls",
+          "value": "Voltage indicator, timer, power up/down, on/off"
+        },
+        {
+          "key": "Cookware",
+          "value": "Flat-bottom steel, aluminium, iron, copper, ceramic, glass"
+        },
+        {
+          "key": "Power supply",
+          "value": "220–240V AC, 50Hz"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Use the vessels you have",
+          "text": "Use the pots and pans already in your kitchen."
+        },
+        {
+          "title": "Indian preset menus",
+          "text": "One-touch Dosa/Chapati, Hot Milk, Boil Water, Rice, Soup and Frying."
+        },
+        {
+          "title": "Display and timer",
+          "text": "Adjust heat with the arrow keys and set a timer for hands-free cooking."
+        },
+        {
+          "title": "Voltage check",
+          "text": "A dedicated button shows the supply voltage; the glass carries a hot-surface warning."
+        },
+        {
+          "title": "Wipe-clean glass",
+          "text": "The smooth top wipes clean with a damp cloth once cool."
+        }
+      ],
+      "order": 8
+    },
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "",
+      "colours": [],
+      "galleryUrls": [],
+      "featured": false,
+      "published": true,
+      "sku": "CSECURE-008",
+      "title": "Digital Induction Cooktop 2000W",
+      "category": "induction-cooktops",
+      "imageUrl": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/8-840x840.webp",
+      "features": [
+        "2000W",
+        "8 presets",
+        "Touch controls"
+      ],
+      "shortDescription": "2000W induction with touch controls, a 4-digit LED display and eight one-touch cooking modes.",
+      "fullDescription": "Up to 2000W of induction power for fast boiling, frying and everyday meals. Eight preset modes take the guesswork out of daily cooking, and a voltage check button helps on unstable supply.",
+      "specs": [
+        {
+          "key": "Product type",
+          "value": "Induction cooktop"
+        },
+        {
+          "key": "Power",
+          "value": "2000W"
+        },
+        {
+          "key": "Top surface",
+          "value": "Black glass with hot-surface warning"
+        },
+        {
+          "key": "Controls",
+          "value": "Touch panel with 4-digit red LED display"
+        },
+        {
+          "key": "Preset modes",
+          "value": "Hot Pot, Curry, Fry, Milk, Water, Steam, Soup, Rice"
+        },
+        {
+          "key": "Other functions",
+          "value": "Voltage check, preset timer, power and time keys, function selector"
+        },
+        {
+          "key": "Cookware",
+          "value": "Induction-compatible flat base, 10 cm or larger"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "2000W heating",
+          "text": "Fast boiling and frying for everyday cooking."
+        },
+        {
+          "title": "Eight one-touch modes",
+          "text": "Hot Pot, Curry, Fry, Milk, Water, Steam, Soup and Rice."
+        },
+        {
+          "title": "Display and timer",
+          "text": "A bright 4-digit screen and up/down keys for power and time."
+        },
+        {
+          "title": "Voltage check",
+          "text": "Check the supply before you cook."
+        },
+        {
+          "title": "Easy to clean",
+          "text": "Flat black glass wipes clean once cool."
+        }
+      ],
+      "order": 9
+    },
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "1 Year",
+      "colours": [],
+      "galleryUrls": [],
+      "featured": true,
+      "published": true,
+      "sku": "CSECURE-009",
+      "title": "Black & Gold Digital Induction Cooktop",
+      "category": "induction-cooktops",
+      "imageUrl": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/9-840x840.webp",
+      "features": [
+        "Gold accents",
+        "8 presets",
+        "Touch controls"
+      ],
+      "shortDescription": "Black glass induction with a gold accent ring, touch controls and eight built-in cooking presets.",
+      "fullDescription": "A full black glass top with gold accents for a cleaner, more refined countertop. Eight presets, a 4-digit display, timer and voltage check button cover daily cooking.",
+      "specs": [
+        {
+          "key": "Product type",
+          "value": "Induction cooktop"
+        },
+        {
+          "key": "Finish",
+          "value": "Black glass with gold accent ring and icons"
+        },
+        {
+          "key": "Controls",
+          "value": "Touch panel with 4-digit LED display"
+        },
+        {
+          "key": "Preset modes",
+          "value": "8 built-in presets"
+        },
+        {
+          "key": "Other functions",
+          "value": "Voltage check, preset timer, +/− keys, function selector"
+        },
+        {
+          "key": "Cookware",
+          "value": "Induction-compatible: magnetic steel, cast iron, induction-base pans"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Black and gold design",
+          "text": "Full-glass top with gold accents."
+        },
+        {
+          "title": "Eight presets",
+          "text": "Start everyday cooking with one touch."
+        },
+        {
+          "title": "Display and timer",
+          "text": "Clear 4-digit screen with + and − keys."
+        },
+        {
+          "title": "Voltage check",
+          "text": "Plus clear warnings to let the surface cool before wiping."
+        },
+        {
+          "title": "Smooth glass",
+          "text": "Wipes clean with a damp cloth."
+        }
+      ],
+      "order": 10
+    },
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "",
+      "colours": [],
+      "galleryUrls": [],
+      "featured": false,
+      "published": true,
+      "sku": "CSECURE-010",
+      "title": "Stainless Steel Infrared Cooktop 2200W",
+      "category": "infrared-cooktops",
+      "imageUrl": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/10-840x840.webp",
+      "features": [
+        "Steel body",
+        "Touch + knob",
+        "Side handles"
+      ],
+      "shortDescription": "2200W infrared cooktop with a stainless steel body, side handles, touch presets and a rotary heat knob.",
+      "fullDescription": "A black glass cooking top in a stainless steel housing with metal side handles for safe lifting. Use the rotary knob for smooth heat control and the touch keys for Fry, BBQ, Soup, Hot Pot and the timer.",
+      "specs": [
+        {
+          "key": "Product type",
+          "value": "Infrared cooktop"
+        },
+        {
+          "key": "Power",
+          "value": "2200W"
+        },
+        {
+          "key": "Body",
+          "value": "Stainless steel housing, black glass top"
+        },
+        {
+          "key": "Handles",
+          "value": "Dual metal side handles"
+        },
+        {
+          "key": "Controls",
+          "value": "Touch panel, digital display, rotary knob (Min–Max)"
+        },
+        {
+          "key": "Preset modes",
+          "value": "Fry, BBQ, Soup, Hot Pot"
+        },
+        {
+          "key": "Other functions",
+          "value": "Built-in timer, touch on/off"
+        },
+        {
+          "key": "Cookware",
+          "value": "Flat-bottom steel, aluminium, iron, copper, ceramic, glass"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Any flat-bottom vessel",
+          "text": "Works with aluminium, steel, cast iron, ceramic and glass."
+        },
+        {
+          "title": "Knob plus touch",
+          "text": "Rotary heat control with touch presets and timer."
+        },
+        {
+          "title": "Steel body, side handles",
+          "text": "Sturdy housing that is easier and safer to lift."
+        },
+        {
+          "title": "Display and timer",
+          "text": "Check settings at a glance and cook hands-free."
+        },
+        {
+          "title": "Wipe-clean glass",
+          "text": "Smooth black top cleans easily once cool."
+        }
+      ],
+      "order": 11
+    },
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "",
+      "colours": [],
+      "galleryUrls": [],
+      "featured": false,
+      "published": true,
+      "sku": "CSECURE-015",
+      "title": "Stainless Steel Infrared Cooktop 2600W",
+      "category": "infrared-cooktops",
+      "imageUrl": "/products/cooktop-steel-2600w.webp",
+      "features": [
+        "2600W",
+        "Touch + knob",
+        "Side handles"
+      ],
+      "shortDescription": "High-power 2600W infrared cooktop with a stainless steel body, side handles, touch presets and a rotary heat knob.",
+      "fullDescription": "A black glass cooking top in a stainless steel housing with metal side handles for safe lifting. Use the rotary knob for smooth heat control and the touch keys for Fry, BBQ, Soup, Hot Pot and the timer.",
+      "specs": [
+        {
+          "key": "Product type",
+          "value": "Infrared cooktop"
+        },
+        {
+          "key": "Power",
+          "value": "2600W"
+        },
+        {
+          "key": "Body",
+          "value": "Stainless steel housing, black glass top"
+        },
+        {
+          "key": "Handles",
+          "value": "Dual metal side handles"
+        },
+        {
+          "key": "Controls",
+          "value": "Touch panel, digital display, rotary knob (Min–Max)"
+        },
+        {
+          "key": "Preset modes",
+          "value": "Fry, BBQ, Soup, Hot Pot"
+        },
+        {
+          "key": "Other functions",
+          "value": "Built-in timer, touch on/off"
+        },
+        {
+          "key": "Cookware",
+          "value": "Flat-bottom steel, aluminium, iron, copper, ceramic, glass"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Any flat-bottom vessel",
+          "text": "Works with aluminium, steel, cast iron, ceramic and glass."
+        },
+        {
+          "title": "Knob plus touch",
+          "text": "Rotary heat control with touch presets and timer."
+        },
+        {
+          "title": "Steel body, side handles",
+          "text": "Sturdy housing that is easier and safer to lift."
+        },
+        {
+          "title": "Display and timer",
+          "text": "Check settings at a glance and cook hands-free."
+        },
+        {
+          "title": "Wipe-clean glass",
+          "text": "Smooth black top cleans easily once cool."
+        }
+      ],
+      "order": 12
+    },
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "",
+      "colours": [
+        {
+          "name": "White & Blue",
+          "hex": "#5fb6e0"
+        }
+      ],
+      "galleryUrls": [],
+      "featured": false,
+      "published": true,
+      "sku": "CSECURE-011",
+      "title": "Electric Dry Iron, White & Blue",
+      "category": "irons",
+      "imageUrl": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/11-840x840.webp",
+      "features": [
+        "Non-stick soleplate",
+        "Fabric dial",
+        "Power light"
+      ],
+      "shortDescription": "A light everyday dry iron with a non-stick soleplate, fabric thermostat and power indicator.",
+      "fullDescription": "Made for quick daily pressing of shirts, trousers and everyday wear. Set the centre dial for cotton, silk, wool or synthetics; the indicator light shows when it has reached temperature.",
+      "specs": [
+        {
+          "key": "Product type",
+          "value": "Electric dry iron"
+        },
+        {
+          "key": "Colour",
+          "value": "White and blue"
+        },
+        {
+          "key": "Soleplate",
+          "value": "Black non-stick coated"
+        },
+        {
+          "key": "Temperature control",
+          "value": "Centre rotary dial with fabric settings"
+        },
+        {
+          "key": "Other features",
+          "value": "Power indicator light, ergonomic handle, flexible cord guard"
+        },
+        {
+          "key": "Power supply",
+          "value": "220–240V AC, 50Hz"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Non-stick soleplate",
+          "text": "Glides over clothes and helps prevent sticking or scorching."
+        },
+        {
+          "title": "Fabric dial",
+          "text": "Set the right heat for cotton, silk, wool and synthetics."
+        },
+        {
+          "title": "Power indicator",
+          "text": "Shows when the iron is heating and when it is ready."
+        },
+        {
+          "title": "Comfortable grip",
+          "text": "Contoured handle with a cord guard to stop the wire bending."
+        },
+        {
+          "title": "Lightweight",
+          "text": "Daily pressing without tiring your hand."
+        }
+      ],
+      "order": 13
+    },
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#2b2b2b"
+        }
+      ],
+      "galleryUrls": [],
+      "featured": false,
+      "published": true,
+      "sku": "CSECURE-016",
+      "title": "Electric Dry Iron, Black",
+      "category": "irons",
+      "imageUrl": "/products/dry-iron-black.webp",
+      "features": [
+        "Non-stick soleplate",
+        "Fabric dial",
+        "Power light"
+      ],
+      "shortDescription": "A light everyday dry iron in black with a non-stick soleplate, fabric thermostat and power indicator.",
+      "fullDescription": "Made for quick daily pressing of shirts, trousers and everyday wear. Set the centre dial for cotton, silk, wool or synthetics; the indicator light shows when it has reached temperature.",
+      "specs": [
+        {
+          "key": "Product type",
+          "value": "Electric dry iron"
+        },
+        {
+          "key": "Colour",
+          "value": "Black"
+        },
+        {
+          "key": "Soleplate",
+          "value": "Black non-stick coated"
+        },
+        {
+          "key": "Temperature control",
+          "value": "Centre rotary dial with fabric settings"
+        },
+        {
+          "key": "Other features",
+          "value": "Power indicator light, ergonomic handle, flexible cord guard"
+        },
+        {
+          "key": "Power supply",
+          "value": "220–240V AC, 50Hz"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Non-stick soleplate",
+          "text": "Glides over clothes and helps prevent sticking or scorching."
+        },
+        {
+          "title": "Fabric dial",
+          "text": "Set the right heat for cotton, silk, wool and synthetics."
+        },
+        {
+          "title": "Power indicator",
+          "text": "Shows when the iron is heating and when it is ready."
+        },
+        {
+          "title": "Comfortable grip",
+          "text": "Contoured handle with a cord guard to stop the wire bending."
+        },
+        {
+          "title": "Lightweight",
+          "text": "Daily pressing without tiring your hand."
+        }
+      ],
+      "order": 14
+    },
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "",
+      "colours": [
+        {
+          "name": "Dark Grey & Black",
+          "hex": "#3a3a3a"
+        }
+      ],
+      "galleryUrls": [],
+      "featured": false,
+      "published": true,
+      "sku": "CSECURE-012",
+      "title": "Heavyweight Electric Dry Iron",
+      "category": "irons",
+      "imageUrl": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/12-840x840.webp",
+      "features": [
+        "Heavy soleplate",
+        "Braided cord",
+        "Fabric dial"
+      ],
+      "shortDescription": "A heavyweight dry iron for crisp pressing, with a non-stick soleplate and braided cord.",
+      "fullDescription": "The extra weight presses firmly on tough creases in cotton, denim and ethnic wear with less effort from you. A thick braided cord resists tangling and wear.",
+      "specs": [
+        {
+          "key": "Product type",
+          "value": "Heavyweight dry iron"
+        },
+        {
+          "key": "Colour",
+          "value": "Dark grey and black"
+        },
+        {
+          "key": "Soleplate",
+          "value": "Non-stick coated heavy soleplate"
+        },
+        {
+          "key": "Temperature control",
+          "value": "Centre rotary dial with fabric settings"
+        },
+        {
+          "key": "Cord",
+          "value": "Braided, with flexible cord guard"
+        },
+        {
+          "key": "Other features",
+          "value": "Power indicator light, ergonomic handle"
+        },
+        {
+          "key": "Power supply",
+          "value": "220–240V AC, 50Hz"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Crisp pressing",
+          "text": "Added weight flattens tough wrinkles with less hand pressure."
+        },
+        {
+          "title": "Non-stick soleplate",
+          "text": "Glides across fabrics without sticking."
+        },
+        {
+          "title": "Fabric dial",
+          "text": "Match the heat to cotton, linen, silk or synthetics."
+        },
+        {
+          "title": "Braided cord",
+          "text": "Resists tangling, wear and bending."
+        },
+        {
+          "title": "Heating light",
+          "text": "Shows when the iron reaches temperature."
+        }
+      ],
+      "order": 15
+    },
+    {
+      "price": null,
+      "mrp": null,
+      "warranty": "1 Year",
+      "colours": [
+        {
+          "name": "Blue & White",
+          "hex": "#3d63d8"
+        }
+      ],
+      "galleryUrls": [],
+      "featured": false,
+      "published": true,
+      "sku": "CSECURE-013",
+      "title": "Electric Steam & Dry Iron",
+      "category": "irons",
+      "imageUrl": "https://oceanic-blueviolet-salamander-86.hostingersite.com/wp-content/uploads/2026/12/13-840x840.webp",
+      "features": [
+        "Steam burst",
+        "Water spray",
+        "See-through tank"
+      ],
+      "shortDescription": "Steam and dry iron with steam burst, water spray, a see-through tank and fabric thermostat.",
+      "fullDescription": "Combine dry ironing with steam burst and water spray for stubborn creases in cotton, linen and formal shirts. The translucent tank shows the water level while you work.",
+      "specs": [
+        {
+          "key": "Product type",
+          "value": "Steam and dry iron"
+        },
+        {
+          "key": "Colour",
+          "value": "Blue and white"
+        },
+        {
+          "key": "Soleplate",
+          "value": "Black non-stick coated"
+        },
+        {
+          "key": "Water tank",
+          "value": "Translucent blue"
+        },
+        {
+          "key": "Controls",
+          "value": "Fabric dial, steam burst and spray buttons, variable steam slider"
+        },
+        {
+          "key": "Other features",
+          "value": "Front spray nozzle, power indicator, flexible cord guard"
+        },
+        {
+          "key": "Power supply",
+          "value": "220–240V AC, 50Hz"
+        }
+      ],
+      "highlights": [
+        {
+          "title": "Steam and spray",
+          "text": "Steam burst and water spray relax stubborn creases."
+        },
+        {
+          "title": "Non-stick soleplate",
+          "text": "Glides across garments without sticking."
+        },
+        {
+          "title": "See-through tank",
+          "text": "Check the water level at a glance."
+        },
+        {
+          "title": "Fabric dial",
+          "text": "The right heat for cotton, wool, silk and synthetics."
+        },
+        {
+          "title": "Comfortable handle",
+          "text": "Contoured grip and cord guard for easier daily ironing."
+        }
+      ],
+      "order": 16
+    }
+  ]
+}

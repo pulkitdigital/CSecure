@@ -1,0 +1,41 @@
+rules_version = '2';
+
+// CSecure. Admin = any signed-in Firebase Authentication user
+// (create exactly one email/password user for the admin in the Firebase console).
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() { return request.auth != null; }
+
+    // Catalogue: public can read, only the admin can write.
+    // products/{categorySlug} holds that category's products, one field per product.
+    match /products/{folder} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    // Older layout (products/{categorySlug}/items/{slug}): the admin app moves these into the
+    // category documents on sign-in, so it needs to read and delete them.
+    match /{path=**}/items/{slug} {
+      allow read, delete: if isAdmin();
+    }
+
+    match /categories/{slug} {
+      allow read: if true;
+      allow create, update: if isAdmin() && request.resource.data.slug == slug;
+      allow delete: if isAdmin();
+    }
+
+    // Contact form: anyone can submit a "new" enquiry; only the admin can read/change/delete.
+    match /enquiries/{id} {
+      allow create: if request.resource.data.status == "new"
+                    && request.resource.data.name is string
+                    && request.resource.data.name.size() <= 200
+                    && request.resource.data.message.size() <= 5000;
+      allow read, update, delete: if isAdmin();
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
