@@ -1,7 +1,7 @@
 # CSecure Website
 
 Product showcase site for **CSecure** (a brand of MKAYY Private Limited) with an admin panel to
-manage products, categories and enquiries. Design comes from `csecure-home.html` (black and gold).
+manage products, categories and enquiries. Black and gold design.
 The admin flow follows the older TensoCraft project.
 
 **Stack:** React 19 + Vite, React Router. Data in **Firebase Firestore**, images on **Cloudinary**.
@@ -81,9 +81,7 @@ CSecure/
   <category-slug>/<product-slug>/...       gallery images
 ```
 
-The catalogue images were moved there with `node scripts/upload-images-to-cloudinary.mjs`, which
-also rewrote `src/data/seed.json` with the Cloudinary links (the old file is in
-`scripts/seed.before-cloudinary.json`). Running it again skips images already on Cloudinary.
+The catalogue images are already on Cloudinary and `src/data/seed.json` uses those links.
 
 **One-time Firebase setup** (in console.firebase.google.com, signed in as the project owner):
 
@@ -127,7 +125,7 @@ src/
     store/local.js           Local mode storage (IndexedDB)
     store/firebase.js        Firestore storage + Firebase Auth
     upload.js                Cloudinary upload, or in-browser resize in local mode
-  data/seed.json             Starting catalogue (from csecure-home.html)
+  data/seed.json             Starting catalogue (images on Cloudinary)
   context/AuthContext.jsx    Admin login
   components/                SiteLayout, ProductCard, EnquiryForm, Sections, admin/*
   pages/                     Home, Products, ProductDetail, About, Contact, admin/*
