@@ -144,6 +144,6 @@ src/
 ## Enquiries by email
 
 - The **enquiry form** sends through **Web3Forms** (`sendEnquiryMail` in `src/lib/mail.js`) to the Gmail the access key was made with. It works on any hosting and on `npm run dev` too, no server needed. The key is `WEB3FORMS_KEY` in `src/lib/config.js` (or `VITE_WEB3FORMS_KEY` in `.env`); it is safe in site code because it can only send to that one inbox. To change the receiving Gmail, make a new key at web3forms.com with that address.
-- Email subjects start with `[CSecure]`, so in a Gmail shared with other sites a filter on that word can label them.
+- Email subjects start with `[CSecure]` and the email is kept plain (no emoji or links) so Gmail does not mark it as spam, so in a Gmail shared with other sites a filter on that word can label them.
 - If Web3Forms can't be reached, the visitor's own mail app opens with the details filled in.
 - The **sticky button** and every **Enquire** button open the visitor's mail app, addressed to `CONTACT.email` in `src/lib/config.js`.

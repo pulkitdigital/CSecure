@@ -1,4 +1,5 @@
 import { CONTACT, WEB3FORMS_KEY } from "./config";
+import { indiaDateTime } from "./utils";
 import { formatPrice } from "./utils";
 
 /** mailto: link that opens the visitor's mail app with the subject and message filled in. */
@@ -56,47 +57,27 @@ export function enquiryMailUrl(v) {
   return mailUrl(`Website enquiry (${v.lookingFor}): ${v.name}`, enquiryMessage(v));
 }
 
-/** Date and time in India, e.g. "Mon, 21 Dec 2026, 4:35 PM IST". */
-function indiaTime() {
-  const t = new Date().toLocaleString("en-IN", {
-    timeZone: "Asia/Kolkata",
-    weekday: "short",
-    day: "numeric",
-    month: "short",
-    year: "numeric",
-    hour: "numeric",
-    minute: "2-digit",
-    hour12: true,
-  });
-  return `${t.replace(/\b(am|pm)\b/, (m) => m.toUpperCase())} IST`;
-}
-
 /**
  * Sends the enquiry to the team's Gmail through Web3Forms. Throws if it was not sent.
  * Web3Forms lists every field below as a row in the email, in this order, so the keys are written as labels.
  */
 export async function sendEnquiryMail(v, website = "") {
   if (website) return; // hidden field filled in: a bot. Act as if it was sent.
-  const urgent = v.lookingFor === "Service";
   // "9621195498" -> "+91 96211 95498", so phone apps pick it up as a number to call.
   const digits = v.contact.replace(/\D/g, "").replace(/^(91|0)(?=\d{10}$)/, "");
   const phone = digits.length === 10 ? `+91 ${digits.slice(0, 5)} ${digits.slice(5)}` : v.contact.trim();
-  const site = pageLink("/");
+  // Kept plain on purpose: emoji, links to the site and sales-style wording push mail to Gmail's spam folder.
   const payload = {
     access_key: WEB3FORMS_KEY,
-    subject: `[CSecure] ${v.lookingFor} enquiry · ${v.type} · ${v.name}`,
-    from_name: "CSecure Website",
-    "Enquiry": `${urgent ? "🔧" : "🛒"} ${v.lookingFor.toUpperCase()}: ${v.type}`,
-    "Customer name": v.name,
+    subject: `[CSecure] New ${v.lookingFor.toLowerCase()} enquiry from ${v.name}`,
+    from_name: "CSecure Enquiry Form",
+    "Request": `${v.lookingFor} - ${v.type}`,
+    "Name": v.name,
     "Phone": phone,
     "Product": v.product,
-    "Message": v.message?.trim() || "(No message written)",
-    "Received on": indiaTime(),
-    "Next step": urgent
-      ? "Call the customer, confirm the model and purchase date, and log the service request."
-      : "Call the customer with price, availability and the nearest dealer.",
+    "Message": v.message?.trim() || "-",
+    "Received": indiaDateTime(),
   };
-  if (site) payload["Sent from"] = site;
   const res = await fetch("https://api.web3forms.com/submit", {
     method: "POST",
     headers: { "Content-Type": "application/json", Accept: "application/json" },

@@ -5,7 +5,8 @@ import { getStore } from "./store";
 import { DATA_MODE } from "./config";
 import {
   byOrderThen,
-  newId,
+  enquiryId,
+  indiaDateTime,
   slugify,
   SLUG_RE,
   toNumberOrNull,
@@ -290,7 +291,8 @@ export async function deleteCategory(slug) {
 
 export async function addEnquiry(data) {
   const s = await getStore();
-  const id = newId();
+  const at = new Date();
+  const id = enquiryId(data.name, at); // e.g. 2026-12-21_23-28-17_aditya-kumar_k3p
   await s.set("enquiries", id, {
     name: str(data.name).slice(0, 200), // limits match firestore.rules
     contact: str(data.contact),
@@ -300,7 +302,8 @@ export async function addEnquiry(data) {
     product: str(data.product),
     message: str(data.message).slice(0, 5000),
     status: "new",
-    createdAt: now(),
+    receivedOn: indiaDateTime(at), // readable in the Firebase console
+    createdAt: at.toISOString(),
   });
   return id;
 }

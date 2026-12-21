@@ -61,6 +61,34 @@ export function uniqueStrings(list) {
   return [...new Set(list.map((x) => String(x ?? "").trim()).filter(Boolean))];
 }
 
-export function newId() {
-  return `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+/** Parts of a date in India time: { year, month, day, hour, minute, second } as 2-digit strings. */
+function indiaParts(date) {
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Asia/Kolkata",
+    year: "numeric", month: "2-digit", day: "2-digit",
+    hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23",
+  }).formatToParts(date);
+  return Object.fromEntries(parts.map((p) => [p.type, p.value]));
+}
+
+/**
+ * Enquiry id that sorts by date in the Firebase console, in India time:
+ * "2026-12-21_23-28-17_aditya-kumar_k3p". The 3 letters at the end keep two
+ * enquiries from the same name in the same second apart.
+ */
+export function enquiryId(name, date = new Date()) {
+  const t = indiaParts(date);
+  const who = slugify(name).slice(0, 30) || "visitor";
+  const tail = Math.random().toString(36).slice(2, 5).padEnd(3, "0");
+  return `${t.year}-${t.month}-${t.day}_${t.hour}-${t.minute}-${t.second}_${who}_${tail}`;
+}
+
+/** "21 Dec 2026, 11:28:17 PM IST" */
+export function indiaDateTime(date = new Date()) {
+  const s = date.toLocaleString("en-IN", {
+    timeZone: "Asia/Kolkata",
+    day: "numeric", month: "short", year: "numeric",
+    hour: "numeric", minute: "2-digit", second: "2-digit", hour12: true,
+  });
+  return `${s.replace(/\b(am|pm)\b/, (m) => m.toUpperCase())} IST`;
 }
